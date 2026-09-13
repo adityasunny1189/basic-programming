@@ -2,9 +2,12 @@
   "project_id": "basic-programming",
   "project_version": "1.0.0",
   "cli_version": "0.5.0",
-  "current_task": "",
-  "completed_tasks": [],
+  "current_task": "task-02-prime-number",
+  "completed_tasks": [
+    "task-01-even-odd"
+  ],
   "timestamps": {
-    "initialized": "2026-09-13T17:20:22Z"
+    "initialized": "2026-09-13T17:20:22Z",
+    "task-01-even-odd": "2026-09-13T17:22:58Z"
   }
 }
